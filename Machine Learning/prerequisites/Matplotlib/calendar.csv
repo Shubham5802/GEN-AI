@@ -1,0 +1,732 @@
+Sales Person,Country,Product,Date,Amount,Boxes Shipped
+Karlen McCaffrey,Australia,85% Dark Bars,01-Jan-23,$231,210
+Van Tuxwell,Australia,Mint Chip Choco,02-Jan-23,$193,160
+Dennison Crosswaite,Canada,Almond Choco,03-Jan-23,$103,89
+Ches Bonnell,USA,Orange Choco,04-Jan-23,$350,372
+Dennison Crosswaite,Canada,Eclairs,05-Jan-23,$307,316
+Dennison Crosswaite,Canada,Milk Bars,06-Jan-23,$317,264
+Jehu Rudeforth,UK,Smooth Sliky Salty,07-Jan-23,$147,172
+Dennison Crosswaite,India,85% Dark Bars,08-Jan-23,$391,332
+Husein Augar,USA,Milk Bars,09-Jan-23,$265,227
+Ches Bonnell,New Zealand,85% Dark Bars,10-Jan-23,$195,188
+Gigi Bohling,UK,Orange Choco,11-Jan-23,$186,191
+Husein Augar,UK,Almond Choco,12-Jan-23,$102,106
+Jehu Rudeforth,New Zealand,Almond Choco,13-Jan-23,$52,55
+Ches Bonnell,New Zealand,Smooth Sliky Salty,14-Jan-23,$236,230
+Dennison Crosswaite,India,Milk Bars,15-Jan-23,$375,357
+Ches Bonnell,Australia,White Choc,16-Jan-23,$47,44
+Husein Augar,USA,Eclairs,17-Jan-23,$432,346
+Ches Bonnell,India,85% Dark Bars,18-Jan-23,$390,334
+Husein Augar,India,Smooth Sliky Salty,19-Jan-23,$137,125
+Jehu Rudeforth,Australia,White Choc,20-Jan-23,$324,260
+Madelene Upcott,USA,Almond Choco,21-Jan-23,$77,82
+Dennison Crosswaite,India,Mint Chip Choco,22-Jan-23,$282,308
+Gigi Bohling,Australia,Milk Bars,23-Jan-23,$313,286
+Gigi Bohling,India,99% Dark & Pure,24-Jan-23,$134,154
+Madelene Upcott,Canada,Almond Choco,25-Jan-23,$39,45
+Oby Sorrel,UK,Eclairs,26-Jan-23,$410,388
+Oby Sorrel,India,85% Dark Bars,27-Jan-23,$196,189
+Jehu Rudeforth,India,Peanut Butter Cubes,28-Jan-23,$437,359
+Dennison Crosswaite,New Zealand,99% Dark & Pure,29-Jan-23,$305,277
+Husein Augar,New Zealand,99% Dark & Pure,30-Jan-23,$333,315
+Jehu Rudeforth,USA,White Choc,31-Jan-23,$323,308
+Ches Bonnell,UK,85% Dark Bars,01-Feb-23,$88,93
+Ches Bonnell,Canada,85% Dark Bars,02-Feb-23,$135,158
+Karlen McCaffrey,Australia,Eclairs,03-Feb-23,$183,197
+Gigi Bohling,New Zealand,Orange Choco,04-Feb-23,$236,209
+Ches Bonnell,Australia,Mint Chip Choco,05-Feb-23,$33,36
+Madelene Upcott,New Zealand,White Choc,06-Feb-23,$227,227
+Jehu Rudeforth,Canada,Orange Choco,07-Feb-23,$66,78
+Karlen McCaffrey,India,Mint Chip Choco,08-Feb-23,$357,302
+Karlen McCaffrey,Canada,Mint Chip Choco,09-Feb-23,$254,279
+Madelene Upcott,India,Eclairs,10-Feb-23,$354,370
+Oby Sorrel,Australia,Milk Bars,11-Feb-23,$364,303
+Madelene Upcott,India,99% Dark & Pure,12-Feb-23,$168,159
+Madelene Upcott,Canada,Eclairs,13-Feb-23,$460,387
+Husein Augar,India,Peanut Butter Cubes,14-Feb-23,$195,176
+Ches Bonnell,USA,Almond Choco,15-Feb-23,$164,143
+Ches Bonnell,USA,Eclairs,16-Feb-23,$323,364
+Oby Sorrel,Canada,Smooth Sliky Salty,17-Feb-23,$171,160
+Van Tuxwell,New Zealand,Eclairs,18-Feb-23,$52,49
+Karlen McCaffrey,UK,Mint Chip Choco,19-Feb-23,$237,198
+Madelene Upcott,New Zealand,Smooth Sliky Salty,20-Feb-23,$320,322
+Oby Sorrel,UK,Orange Choco,21-Feb-23,$99,91
+Jan Morforth,USA,Almond Choco,22-Feb-23,$170,195
+Jan Morforth,Australia,Milk Bars,23-Feb-23,$69,69
+Ches Bonnell,USA,Milk Bars,24-Feb-23,$274,280
+Oby Sorrel,Canada,Orange Choco,25-Feb-23,$182,200
+Madelene Upcott,New Zealand,85% Dark Bars,26-Feb-23,$171,145
+Oby Sorrel,Australia,Smooth Sliky Salty,27-Feb-23,$106,106
+Husein Augar,New Zealand,Almond Choco,28-Feb-23,$291,234
+Husein Augar,India,Mint Chip Choco,01-Mar-23,$298,274
+Madelene Upcott,India,99% Dark & Pure,02-Mar-23,$412,377
+Jan Morforth,Australia,White Choc,03-Mar-23,$206,186
+Dennison Crosswaite,USA,Peanut Butter Cubes,04-Mar-23,$91,81
+Ches Bonnell,Canada,Milk Bars,05-Mar-23,$306,336
+Oby Sorrel,Canada,99% Dark & Pure,06-Mar-23,$266,259
+Karlen McCaffrey,India,Mint Chip Choco,07-Mar-23,$271,286
+Jan Morforth,India,85% Dark Bars,08-Mar-23,$57,56
+Dennison Crosswaite,New Zealand,White Choc,09-Mar-23,$123,138
+Jehu Rudeforth,Australia,Almond Choco,10-Mar-23,$385,311
+Madelene Upcott,India,Mint Chip Choco,11-Mar-23,$314,336
+Ches Bonnell,New Zealand,White Choc,12-Mar-23,$207,185
+Ches Bonnell,Australia,85% Dark Bars,13-Mar-23,$315,325
+Dennison Crosswaite,New Zealand,White Choc,14-Mar-23,$407,339
+Gigi Bohling,New Zealand,White Choc,15-Mar-23,$186,167
+Dennison Crosswaite,New Zealand,Mint Chip Choco,16-Mar-23,$326,361
+Madelene Upcott,USA,White Choc,17-Mar-23,$153,129
+Jan Morforth,Canada,99% Dark & Pure,18-Mar-23,$136,111
+Van Tuxwell,New Zealand,99% Dark & Pure,19-Mar-23,$338,279
+Jan Morforth,India,Mint Chip Choco,20-Mar-23,$281,261
+Van Tuxwell,UK,Peanut Butter Cubes,21-Mar-23,$66,73
+Jan Morforth,India,Peanut Butter Cubes,22-Mar-23,$311,336
+Oby Sorrel,USA,Eclairs,23-Mar-23,$116,95
+Van Tuxwell,USA,85% Dark Bars,24-Mar-23,$348,325
+Madelene Upcott,UK,99% Dark & Pure,25-Mar-23,$20,22
+Gigi Bohling,USA,Milk Bars,26-Mar-23,$388,322
+Karlen McCaffrey,India,99% Dark & Pure,27-Mar-23,$353,319
+Madelene Upcott,USA,85% Dark Bars,28-Mar-23,$341,316
+Gigi Bohling,USA,Mint Chip Choco,29-Mar-23,$272,272
+Dennison Crosswaite,USA,Almond Choco,30-Mar-23,$202,199
+Van Tuxwell,Australia,Peanut Butter Cubes,31-Mar-23,$271,287
+Jehu Rudeforth,Australia,White Choc,01-Apr-23,$108,125
+Husein Augar,Canada,Almond Choco,02-Apr-23,$379,316
+Karlen McCaffrey,Canada,Mint Chip Choco,03-Apr-23,$240,231
+Van Tuxwell,Canada,Mint Chip Choco,04-Apr-23,$207,194
+Gigi Bohling,Australia,Mint Chip Choco,05-Apr-23,$208,212
+Van Tuxwell,Australia,85% Dark Bars,06-Apr-23,$272,236
+Jan Morforth,India,Mint Chip Choco,07-Apr-23,$29,34
+Gigi Bohling,USA,99% Dark & Pure,08-Apr-23,$73,73
+Jan Morforth,UK,White Choc,09-Apr-23,$97,113
+Dennison Crosswaite,Australia,Almond Choco,10-Apr-23,$57,63
+Van Tuxwell,India,99% Dark & Pure,11-Apr-23,$231,187
+Karlen McCaffrey,USA,Almond Choco,12-Apr-23,$304,273
+Madelene Upcott,New Zealand,Peanut Butter Cubes,13-Apr-23,$274,268
+Madelene Upcott,New Zealand,Peanut Butter Cubes,14-Apr-23,$211,199
+Van Tuxwell,Australia,99% Dark & Pure,15-Apr-23,$412,344
+Madelene Upcott,UK,Peanut Butter Cubes,16-Apr-23,$231,234
+Karlen McCaffrey,India,Mint Chip Choco,17-Apr-23,$54,50
+Van Tuxwell,UK,White Choc,18-Apr-23,$348,310
+Madelene Upcott,Canada,99% Dark & Pure,19-Apr-23,$236,238
+Jan Morforth,New Zealand,Almond Choco,20-Apr-23,$276,261
+Madelene Upcott,USA,Almond Choco,21-Apr-23,$271,234
+Ches Bonnell,India,85% Dark Bars,22-Apr-23,$279,230
+Karlen McCaffrey,UK,Milk Bars,23-Apr-23,$49,54
+Van Tuxwell,New Zealand,99% Dark & Pure,24-Apr-23,$284,232
+Jan Morforth,India,White Choc,25-Apr-23,$274,322
+Gigi Bohling,UK,99% Dark & Pure,26-Apr-23,$155,135
+Gigi Bohling,India,99% Dark & Pure,27-Apr-23,$292,249
+Jan Morforth,India,Eclairs,28-Apr-23,$28,31
+Jan Morforth,USA,Mint Chip Choco,29-Apr-23,$155,152
+Van Tuxwell,New Zealand,Eclairs,30-Apr-23,$218,185
+Madelene Upcott,India,Peanut Butter Cubes,01-May-23,$336,393
+Dennison Crosswaite,Canada,85% Dark Bars,02-May-23,$111,101
+Karlen McCaffrey,UK,85% Dark Bars,03-May-23,$146,125
+Madelene Upcott,UK,White Choc,04-May-23,$185,175
+Van Tuxwell,UK,Orange Choco,05-May-23,$453,397
+Jehu Rudeforth,New Zealand,Orange Choco,06-May-23,$324,344
+Ches Bonnell,USA,Milk Bars,07-May-23,$31,33
+Ches Bonnell,Canada,Orange Choco,08-May-23,$107,108
+Gigi Bohling,UK,White Choc,09-May-23,$306,332
+Madelene Upcott,UK,Mint Chip Choco,10-May-23,$42,42
+Dennison Crosswaite,New Zealand,99% Dark & Pure,11-May-23,$424,345
+Madelene Upcott,UK,Eclairs,12-May-23,$136,126
+Van Tuxwell,UK,85% Dark Bars,13-May-23,$363,368
+Karlen McCaffrey,USA,99% Dark & Pure,14-May-23,$126,131
+Gigi Bohling,USA,Milk Bars,15-May-23,$228,185
+Ches Bonnell,India,Mint Chip Choco,16-May-23,$279,271
+Ches Bonnell,Australia,85% Dark Bars,17-May-23,$83,67
+Karlen McCaffrey,Canada,Mint Chip Choco,18-May-23,$244,231
+Gigi Bohling,Australia,Peanut Butter Cubes,19-May-23,$223,211
+Gigi Bohling,Australia,Mint Chip Choco,20-May-23,$383,317
+Jan Morforth,UK,Milk Bars,21-May-23,$457,398
+Jan Morforth,Australia,Orange Choco,22-May-23,$294,272
+Van Tuxwell,Canada,Almond Choco,23-May-23,$179,175
+Van Tuxwell,USA,Milk Bars,24-May-23,$209,174
+Gigi Bohling,New Zealand,White Choc,25-May-23,$181,178
+Ches Bonnell,UK,Orange Choco,26-May-23,$401,329
+Jan Morforth,UK,Mint Chip Choco,27-May-23,$125,142
+Jan Morforth,USA,Mint Chip Choco,28-May-23,$85,83
+Madelene Upcott,India,White Choc,29-May-23,$155,147
+Gigi Bohling,USA,Mint Chip Choco,30-May-23,$34,28
+Husein Augar,New Zealand,Mint Chip Choco,31-May-23,$57,60
+Madelene Upcott,Australia,Peanut Butter Cubes,01-Jun-23,$63,54
+Van Tuxwell,USA,99% Dark & Pure,02-Jun-23,$351,313
+Jan Morforth,Canada,Eclairs,03-Jun-23,$334,294
+Van Tuxwell,UK,Milk Bars,04-Jun-23,$313,284
+Gigi Bohling,New Zealand,Eclairs,05-Jun-23,$242,195
+Jan Morforth,India,85% Dark Bars,06-Jun-23,$287,292
+Van Tuxwell,Canada,Smooth Sliky Salty,07-Jun-23,$82,81
+Jehu Rudeforth,USA,Mint Chip Choco,08-Jun-23,$337,362
+Ches Bonnell,UK,Milk Bars,09-Jun-23,$183,210
+Madelene Upcott,Canada,85% Dark Bars,10-Jun-23,$352,376
+Jan Morforth,India,Smooth Sliky Salty,11-Jun-23,$94,77
+Karlen McCaffrey,USA,Almond Choco,12-Jun-23,$247,208
+Jan Morforth,New Zealand,Orange Choco,13-Jun-23,$254,284
+Husein Augar,New Zealand,Eclairs,14-Jun-23,$227,208
+Gigi Bohling,New Zealand,Orange Choco,15-Jun-23,$197,189
+Dennison Crosswaite,Australia,Milk Bars,16-Jun-23,$90,83
+Madelene Upcott,USA,Peanut Butter Cubes,17-Jun-23,$183,164
+Jehu Rudeforth,India,White Choc,18-Jun-23,$107,110
+Husein Augar,New Zealand,99% Dark & Pure,19-Jun-23,$165,134
+Jan Morforth,Australia,Orange Choco,20-Jun-23,$289,279
+Ches Bonnell,Canada,Eclairs,21-Jun-23,$285,259
+Oby Sorrel,Australia,85% Dark Bars,22-Jun-23,$276,250
+Oby Sorrel,Canada,Peanut Butter Cubes,23-Jun-23,$145,157
+Jehu Rudeforth,India,Almond Choco,24-Jun-23,$336,384
+Karlen McCaffrey,Canada,Orange Choco,25-Jun-23,$54,53
+Oby Sorrel,UK,Smooth Sliky Salty,26-Jun-23,$173,150
+Husein Augar,UK,Eclairs,27-Jun-23,$75,64
+Ches Bonnell,Australia,Orange Choco,28-Jun-23,$169,148
+Oby Sorrel,Australia,Orange Choco,29-Jun-23,$345,385
+Ches Bonnell,Canada,White Choc,30-Jun-23,$193,159
+Karlen McCaffrey,Australia,Peanut Butter Cubes,01-Jul-23,$427,365
+Karlen McCaffrey,UK,White Choc,02-Jul-23,$250,208
+Husein Augar,India,Eclairs,03-Jul-23,$302,285
+Dennison Crosswaite,Australia,Almond Choco,04-Jul-23,$235,193
+Madelene Upcott,USA,85% Dark Bars,05-Jul-23,$105,121
+Jan Morforth,USA,85% Dark Bars,06-Jul-23,$267,310
+Ches Bonnell,India,Eclairs,07-Jul-23,$333,388
+Madelene Upcott,USA,Orange Choco,08-Jul-23,$114,120
+Jehu Rudeforth,USA,White Choc,09-Jul-23,$299,315
+Madelene Upcott,Canada,Eclairs,10-Jul-23,$110,119
+Jehu Rudeforth,USA,Almond Choco,11-Jul-23,$314,292
+Dennison Crosswaite,Canada,Eclairs,12-Jul-23,$276,319
+Ches Bonnell,India,85% Dark Bars,13-Jul-23,$206,190
+Ches Bonnell,Canada,85% Dark Bars,14-Jul-23,$275,300
+Ches Bonnell,UK,Almond Choco,15-Jul-23,$138,123
+Ches Bonnell,UK,85% Dark Bars,16-Jul-23,$43,50
+Ches Bonnell,New Zealand,Almond Choco,17-Jul-23,$55,56
+Ches Bonnell,Australia,Peanut Butter Cubes,18-Jul-23,$232,189
+Dennison Crosswaite,USA,Mint Chip Choco,19-Jul-23,$386,362
+Madelene Upcott,USA,Smooth Sliky Salty,20-Jul-23,$80,68
+Dennison Crosswaite,Canada,White Choc,21-Jul-23,$215,193
+Oby Sorrel,India,Eclairs,22-Jul-23,$314,287
+Karlen McCaffrey,India,Milk Bars,23-Jul-23,$89,96
+Husein Augar,UK,White Choc,24-Jul-23,$317,294
+Van Tuxwell,New Zealand,Eclairs,25-Jul-23,$118,136
+Madelene Upcott,India,White Choc,26-Jul-23,$383,327
+Gigi Bohling,USA,Almond Choco,27-Jul-23,$296,240
+Van Tuxwell,Australia,Eclairs,28-Jul-23,$270,227
+Madelene Upcott,UK,85% Dark Bars,29-Jul-23,$76,87
+Jehu Rudeforth,Australia,Eclairs,30-Jul-23,$193,196
+Karlen McCaffrey,UK,99% Dark & Pure,31-Jul-23,$337,345
+Madelene Upcott,India,Peanut Butter Cubes,01-Aug-23,$24,27
+Husein Augar,UK,Almond Choco,02-Aug-23,$339,308
+Oby Sorrel,Canada,Orange Choco,03-Aug-23,$242,207
+Karlen McCaffrey,USA,White Choc,04-Aug-23,$286,293
+Van Tuxwell,New Zealand,Smooth Sliky Salty,05-Aug-23,$325,272
+Karlen McCaffrey,Australia,Almond Choco,06-Aug-23,$215,184
+Van Tuxwell,India,Mint Chip Choco,07-Aug-23,$124,137
+Jan Morforth,USA,Peanut Butter Cubes,08-Aug-23,$298,258
+Van Tuxwell,New Zealand,Eclairs,09-Aug-23,$88,73
+Ches Bonnell,USA,Eclairs,10-Aug-23,$224,241
+Madelene Upcott,UK,Eclairs,11-Aug-23,$59,55
+Gigi Bohling,India,85% Dark Bars,12-Aug-23,$294,266
+Karlen McCaffrey,New Zealand,Peanut Butter Cubes,13-Aug-23,$282,258
+Oby Sorrel,USA,Mint Chip Choco,14-Aug-23,$46,52
+Oby Sorrel,New Zealand,Orange Choco,15-Aug-23,$342,307
+Husein Augar,USA,Smooth Sliky Salty,16-Aug-23,$196,178
+Ches Bonnell,UK,Orange Choco,17-Aug-23,$376,319
+Jan Morforth,New Zealand,Orange Choco,18-Aug-23,$41,35
+Husein Augar,Canada,Milk Bars,19-Aug-23,$86,88
+Dennison Crosswaite,Canada,Orange Choco,20-Aug-23,$236,207
+Oby Sorrel,New Zealand,White Choc,21-Aug-23,$109,91
+Gigi Bohling,India,Orange Choco,22-Aug-23,$175,145
+Gigi Bohling,New Zealand,White Choc,23-Aug-23,$248,271
+Van Tuxwell,India,White Choc,24-Aug-23,$64,74
+Gigi Bohling,New Zealand,Smooth Sliky Salty,25-Aug-23,$308,277
+Van Tuxwell,India,Peanut Butter Cubes,26-Aug-23,$55,59
+Madelene Upcott,USA,Milk Bars,27-Aug-23,$92,86
+Jehu Rudeforth,Canada,Smooth Sliky Salty,28-Aug-23,$298,243
+Oby Sorrel,UK,Orange Choco,29-Aug-23,$322,321
+Husein Augar,UK,85% Dark Bars,30-Aug-23,$80,84
+Madelene Upcott,New Zealand,Eclairs,31-Aug-23,$137,133
+Ches Bonnell,UK,Orange Choco,01-Sep-23,$413,371
+Jehu Rudeforth,USA,White Choc,02-Sep-23,$353,396
+Karlen McCaffrey,New Zealand,Orange Choco,03-Sep-23,$241,240
+Jehu Rudeforth,USA,Smooth Sliky Salty,04-Sep-23,$171,189
+Oby Sorrel,Australia,Almond Choco,05-Sep-23,$168,151
+Oby Sorrel,Australia,Orange Choco,06-Sep-23,$298,252
+Van Tuxwell,USA,99% Dark & Pure,07-Sep-23,$244,244
+Madelene Upcott,USA,Milk Bars,08-Sep-23,$132,132
+Van Tuxwell,USA,Orange Choco,09-Sep-23,$30,28
+Gigi Bohling,UK,99% Dark & Pure,10-Sep-23,$72,77
+Karlen McCaffrey,USA,85% Dark Bars,11-Sep-23,$364,384
+Husein Augar,Canada,Almond Choco,12-Sep-23,$175,178
+Gigi Bohling,Canada,99% Dark & Pure,13-Sep-23,$210,203
+Husein Augar,UK,Orange Choco,14-Sep-23,$174,197
+Husein Augar,Canada,Milk Bars,15-Sep-23,$365,317
+Madelene Upcott,Canada,Orange Choco,16-Sep-23,$48,44
+Van Tuxwell,India,Peanut Butter Cubes,17-Sep-23,$49,51
+Gigi Bohling,New Zealand,Milk Bars,18-Sep-23,$109,124
+Oby Sorrel,USA,Peanut Butter Cubes,19-Sep-23,$236,204
+Husein Augar,Australia,Smooth Sliky Salty,20-Sep-23,$248,275
+Karlen McCaffrey,Canada,Orange Choco,21-Sep-23,$186,206
+Ches Bonnell,USA,99% Dark & Pure,22-Sep-23,$169,187
+Gigi Bohling,USA,Smooth Sliky Salty,23-Sep-23,$332,376
+Husein Augar,India,Eclairs,24-Sep-23,$98,81
+Gigi Bohling,New Zealand,Mint Chip Choco,25-Sep-23,$227,237
+Jan Morforth,New Zealand,85% Dark Bars,26-Sep-23,$220,226
+Husein Augar,UK,Mint Chip Choco,27-Sep-23,$235,199
+Dennison Crosswaite,Canada,Mint Chip Choco,28-Sep-23,$358,326
+Gigi Bohling,UK,99% Dark & Pure,29-Sep-23,$112,121
+Jehu Rudeforth,Australia,99% Dark & Pure,30-Sep-23,$391,382
+Ches Bonnell,New Zealand,99% Dark & Pure,01-Oct-23,$175,145
+Husein Augar,India,Mint Chip Choco,02-Oct-23,$227,227
+Ches Bonnell,Australia,Mint Chip Choco,03-Oct-23,$246,217
+Oby Sorrel,India,Peanut Butter Cubes,04-Oct-23,$304,342
+Gigi Bohling,Canada,Orange Choco,05-Oct-23,$212,186
+Madelene Upcott,Australia,Smooth Sliky Salty,06-Oct-23,$149,128
+Madelene Upcott,USA,Eclairs,07-Oct-23,$33,28
+Oby Sorrel,New Zealand,85% Dark Bars,08-Oct-23,$177,158
+Madelene Upcott,USA,Milk Bars,09-Oct-23,$332,333
+Dennison Crosswaite,Canada,Smooth Sliky Salty,10-Oct-23,$20,23
+Jan Morforth,UK,Mint Chip Choco,11-Oct-23,$381,360
+Madelene Upcott,India,Milk Bars,12-Oct-23,$261,226
+Karlen McCaffrey,New Zealand,Almond Choco,13-Oct-23,$68,73
+Karlen McCaffrey,New Zealand,Mint Chip Choco,14-Oct-23,$128,134
+Gigi Bohling,USA,Eclairs,15-Oct-23,$245,230
+Oby Sorrel,Australia,99% Dark & Pure,16-Oct-23,$160,139
+Jehu Rudeforth,India,Milk Bars,17-Oct-23,$74,61
+Dennison Crosswaite,New Zealand,99% Dark & Pure,18-Oct-23,$246,273
+Dennison Crosswaite,Canada,Eclairs,19-Oct-23,$254,275
+Jan Morforth,India,Smooth Sliky Salty,20-Oct-23,$76,65
+Husein Augar,USA,Milk Bars,21-Oct-23,$140,126
+Karlen McCaffrey,USA,85% Dark Bars,22-Oct-23,$127,112
+Jehu Rudeforth,Australia,Peanut Butter Cubes,23-Oct-23,$337,270
+Gigi Bohling,New Zealand,White Choc,24-Oct-23,$364,297
+Gigi Bohling,UK,White Choc,25-Oct-23,$351,296
+Karlen McCaffrey,India,85% Dark Bars,26-Oct-23,$436,376
+Dennison Crosswaite,UK,Orange Choco,27-Oct-23,$314,312
+Madelene Upcott,Canada,Smooth Sliky Salty,28-Oct-23,$156,141
+Karlen McCaffrey,USA,Orange Choco,29-Oct-23,$55,60
+Madelene Upcott,New Zealand,Almond Choco,30-Oct-23,$292,253
+Jehu Rudeforth,USA,Mint Chip Choco,31-Oct-23,$424,368
+Van Tuxwell,UK,Almond Choco,01-Nov-23,$444,390
+Jan Morforth,Australia,Eclairs,02-Nov-23,$110,107
+Jan Morforth,UK,Milk Bars,03-Nov-23,$109,109
+Madelene Upcott,Canada,Eclairs,04-Nov-23,$35,34
+Van Tuxwell,Canada,Smooth Sliky Salty,05-Nov-23,$63,73
+Jan Morforth,New Zealand,Milk Bars,06-Nov-23,$273,230
+Gigi Bohling,Australia,White Choc,07-Nov-23,$242,227
+Van Tuxwell,India,85% Dark Bars,08-Nov-23,$161,160
+Van Tuxwell,UK,Milk Bars,09-Nov-23,$146,137
+Van Tuxwell,Australia,Milk Bars,10-Nov-23,$381,335
+Dennison Crosswaite,Australia,Smooth Sliky Salty,11-Nov-23,$195,194
+Ches Bonnell,Canada,Almond Choco,12-Nov-23,$387,327
+Ches Bonnell,Canada,White Choc,13-Nov-23,$470,386
+Ches Bonnell,UK,Smooth Sliky Salty,14-Nov-23,$141,140
+Madelene Upcott,India,Mint Chip Choco,15-Nov-23,$88,97
+Karlen McCaffrey,USA,White Choc,16-Nov-23,$441,382
+Dennison Crosswaite,Australia,Peanut Butter Cubes,17-Nov-23,$326,261
+Oby Sorrel,UK,Milk Bars,18-Nov-23,$118,130
+Madelene Upcott,New Zealand,Orange Choco,19-Nov-23,$291,256
+Oby Sorrel,Canada,Eclairs,20-Nov-23,$254,215
+Van Tuxwell,USA,85% Dark Bars,21-Nov-23,$443,364
+Husein Augar,India,Milk Bars,22-Nov-23,$105,117
+Van Tuxwell,New Zealand,85% Dark Bars,23-Nov-23,$351,396
+Ches Bonnell,UK,Eclairs,24-Nov-23,$467,375
+Oby Sorrel,Australia,99% Dark & Pure,25-Nov-23,$79,88
+Ches Bonnell,Canada,Almond Choco,26-Nov-23,$75,82
+Gigi Bohling,New Zealand,Almond Choco,27-Nov-23,$240,222
+Husein Augar,India,Almond Choco,28-Nov-23,$38,37
+Jehu Rudeforth,USA,Orange Choco,29-Nov-23,$153,133
+Gigi Bohling,India,Peanut Butter Cubes,30-Nov-23,$171,185
+Husein Augar,UK,99% Dark & Pure,01-Dec-23,$472,388
+Madelene Upcott,Australia,99% Dark & Pure,02-Dec-23,$372,397
+Jehu Rudeforth,New Zealand,Almond Choco,03-Dec-23,$89,77
+Madelene Upcott,Canada,White Choc,04-Dec-23,$314,358
+Husein Augar,Australia,85% Dark Bars,05-Dec-23,$56,54
+Jehu Rudeforth,India,Orange Choco,06-Dec-23,$262,304
+Ches Bonnell,UK,Eclairs,07-Dec-23,$333,341
+Ches Bonnell,India,99% Dark & Pure,08-Dec-23,$349,358
+Van Tuxwell,UK,Smooth Sliky Salty,09-Dec-23,$118,104
+Gigi Bohling,India,Smooth Sliky Salty,10-Dec-23,$370,359
+Van Tuxwell,Canada,Mint Chip Choco,11-Dec-23,$56,64
+Van Tuxwell,UK,99% Dark & Pure,12-Dec-23,$271,217
+Ches Bonnell,UK,Milk Bars,13-Dec-23,$239,198
+Ches Bonnell,USA,Mint Chip Choco,14-Dec-23,$170,140
+Gigi Bohling,India,Eclairs,15-Dec-23,$27,28
+Gigi Bohling,Australia,Eclairs,16-Dec-23,$315,313
+Van Tuxwell,UK,Eclairs,17-Dec-23,$138,147
+Madelene Upcott,India,Almond Choco,18-Dec-23,$244,271
+Gigi Bohling,Australia,85% Dark Bars,19-Dec-23,$151,175
+Husein Augar,Canada,Smooth Sliky Salty,20-Dec-23,$169,161
+Dennison Crosswaite,Australia,85% Dark Bars,21-Dec-23,$320,356
+Karlen McCaffrey,USA,Peanut Butter Cubes,22-Dec-23,$51,55
+Oby Sorrel,USA,Almond Choco,23-Dec-23,$357,299
+Gigi Bohling,India,Almond Choco,24-Dec-23,$316,303
+Oby Sorrel,India,Mint Chip Choco,25-Dec-23,$151,164
+Gigi Bohling,Australia,White Choc,26-Dec-23,$133,119
+Van Tuxwell,UK,Peanut Butter Cubes,27-Dec-23,$21,22
+Gigi Bohling,Canada,85% Dark Bars,28-Dec-23,$398,375
+Gigi Bohling,USA,Peanut Butter Cubes,29-Dec-23,$366,380
+Van Tuxwell,India,85% Dark Bars,30-Dec-23,$117,111
+Jehu Rudeforth,Australia,Eclairs,31-Dec-23,$35,32
+Husein Augar,India,Almond Choco,01-Jan-24,$70,66
+Dennison Crosswaite,USA,Orange Choco,02-Jan-24,$45,45
+Ches Bonnell,Canada,Milk Bars,03-Jan-24,$391,335
+Husein Augar,UK,Eclairs,04-Jan-24,$429,358
+Gigi Bohling,Australia,Mint Chip Choco,05-Jan-24,$72,78
+Ches Bonnell,UK,Mint Chip Choco,06-Jan-24,$274,303
+Karlen McCaffrey,Australia,Peanut Butter Cubes,07-Jan-24,$79,88
+Oby Sorrel,India,Peanut Butter Cubes,08-Jan-24,$197,159
+Jan Morforth,Australia,99% Dark & Pure,09-Jan-24,$303,247
+Gigi Bohling,Australia,99% Dark & Pure,10-Jan-24,$276,293
+Jehu Rudeforth,India,99% Dark & Pure,11-Jan-24,$436,352
+Jehu Rudeforth,Australia,White Choc,12-Jan-24,$35,37
+Van Tuxwell,Canada,Orange Choco,13-Jan-24,$99,94
+Madelene Upcott,Canada,White Choc,14-Jan-24,$132,126
+Oby Sorrel,UK,Eclairs,15-Jan-24,$167,137
+Ches Bonnell,Australia,White Choc,16-Jan-24,$346,399
+Madelene Upcott,New Zealand,Milk Bars,17-Jan-24,$307,315
+Van Tuxwell,USA,Milk Bars,18-Jan-24,$154,141
+Gigi Bohling,India,White Choc,19-Jan-24,$341,389
+Jan Morforth,USA,Mint Chip Choco,20-Jan-24,$197,209
+Husein Augar,UK,Milk Bars,21-Jan-24,$218,210
+Oby Sorrel,UK,Smooth Sliky Salty,22-Jan-24,$221,184
+Karlen McCaffrey,USA,Milk Bars,23-Jan-24,$85,74
+Gigi Bohling,USA,Orange Choco,24-Jan-24,$443,375
+Karlen McCaffrey,Canada,99% Dark & Pure,25-Jan-24,$29,25
+Jehu Rudeforth,Australia,Smooth Sliky Salty,26-Jan-24,$97,86
+Gigi Bohling,New Zealand,Almond Choco,27-Jan-24,$127,107
+Dennison Crosswaite,Australia,99% Dark & Pure,28-Jan-24,$141,126
+Jehu Rudeforth,Canada,Smooth Sliky Salty,29-Jan-24,$80,70
+Karlen McCaffrey,UK,Eclairs,30-Jan-24,$25,26
+Karlen McCaffrey,UK,Orange Choco,31-Jan-24,$254,277
+Dennison Crosswaite,Canada,Milk Bars,01-Feb-24,$447,388
+Jan Morforth,New Zealand,White Choc,02-Feb-24,$60,66
+Jehu Rudeforth,New Zealand,99% Dark & Pure,03-Feb-24,$161,132
+Oby Sorrel,India,Smooth Sliky Salty,04-Feb-24,$231,212
+Dennison Crosswaite,UK,Orange Choco,05-Feb-24,$365,372
+Madelene Upcott,New Zealand,Eclairs,06-Feb-24,$347,283
+Oby Sorrel,USA,Almond Choco,07-Feb-24,$284,311
+Van Tuxwell,India,Smooth Sliky Salty,08-Feb-24,$253,240
+Van Tuxwell,Canada,Orange Choco,09-Feb-24,$158,178
+Madelene Upcott,New Zealand,85% Dark Bars,10-Feb-24,$117,95
+Van Tuxwell,India,99% Dark & Pure,11-Feb-24,$376,348
+Husein Augar,Canada,Smooth Sliky Salty,12-Feb-24,$381,325
+Van Tuxwell,Canada,Smooth Sliky Salty,13-Feb-24,$28,29
+Madelene Upcott,USA,Orange Choco,14-Feb-24,$341,291
+Husein Augar,USA,Eclairs,15-Feb-24,$59,52
+Ches Bonnell,India,99% Dark & Pure,16-Feb-24,$332,300
+Jehu Rudeforth,New Zealand,Orange Choco,17-Feb-24,$410,333
+Karlen McCaffrey,New Zealand,Orange Choco,18-Feb-24,$71,69
+Van Tuxwell,New Zealand,85% Dark Bars,19-Feb-24,$187,184
+Dennison Crosswaite,Canada,Mint Chip Choco,20-Feb-24,$75,67
+Husein Augar,UK,Smooth Sliky Salty,21-Feb-24,$278,235
+Madelene Upcott,Australia,Almond Choco,22-Feb-24,$366,372
+Jehu Rudeforth,Australia,Almond Choco,23-Feb-24,$56,50
+Karlen McCaffrey,New Zealand,White Choc,24-Feb-24,$160,171
+Van Tuxwell,USA,White Choc,25-Feb-24,$416,389
+Madelene Upcott,USA,Smooth Sliky Salty,26-Feb-24,$155,134
+Oby Sorrel,UK,85% Dark Bars,27-Feb-24,$61,70
+Gigi Bohling,Canada,Mint Chip Choco,28-Feb-24,$234,205
+Ches Bonnell,Australia,Smooth Sliky Salty,29-Feb-24,$182,213
+Van Tuxwell,UK,Smooth Sliky Salty,01-Mar-24,$334,271
+Husein Augar,New Zealand,85% Dark Bars,02-Mar-24,$144,139
+Gigi Bohling,India,Peanut Butter Cubes,03-Mar-24,$388,383
+Jan Morforth,UK,Mint Chip Choco,04-Mar-24,$247,217
+Dennison Crosswaite,UK,White Choc,05-Mar-24,$136,128
+Oby Sorrel,Australia,Almond Choco,06-Mar-24,$439,384
+Dennison Crosswaite,UK,White Choc,07-Mar-24,$328,371
+Dennison Crosswaite,New Zealand,Eclairs,08-Mar-24,$225,209
+Dennison Crosswaite,USA,Eclairs,09-Mar-24,$31,29
+Karlen McCaffrey,India,Smooth Sliky Salty,10-Mar-24,$301,246
+Jan Morforth,UK,85% Dark Bars,11-Mar-24,$199,230
+Karlen McCaffrey,Australia,Orange Choco,12-Mar-24,$78,76
+Madelene Upcott,UK,Orange Choco,13-Mar-24,$287,260
+Husein Augar,New Zealand,Mint Chip Choco,14-Mar-24,$363,339
+Husein Augar,India,Eclairs,15-Mar-24,$53,60
+Madelene Upcott,Australia,Peanut Butter Cubes,16-Mar-24,$320,294
+Gigi Bohling,UK,85% Dark Bars,17-Mar-24,$69,73
+Madelene Upcott,UK,Milk Bars,18-Mar-24,$282,304
+Madelene Upcott,India,Orange Choco,19-Mar-24,$215,179
+Gigi Bohling,UK,White Choc,20-Mar-24,$20,22
+Oby Sorrel,Canada,Milk Bars,21-Mar-24,$399,387
+Gigi Bohling,New Zealand,Almond Choco,22-Mar-24,$95,83
+Dennison Crosswaite,New Zealand,99% Dark & Pure,23-Mar-24,$279,246
+Madelene Upcott,India,White Choc,24-Mar-24,$94,88
+Van Tuxwell,Canada,99% Dark & Pure,25-Mar-24,$439,374
+Jan Morforth,USA,Eclairs,26-Mar-24,$311,300
+Madelene Upcott,UK,Almond Choco,27-Mar-24,$357,325
+Ches Bonnell,UK,Milk Bars,28-Mar-24,$217,184
+Husein Augar,USA,White Choc,29-Mar-24,$221,197
+Jehu Rudeforth,Australia,Almond Choco,30-Mar-24,$289,261
+Madelene Upcott,UK,Orange Choco,31-Mar-24,$322,318
+Karlen McCaffrey,New Zealand,Milk Bars,01-Apr-24,$366,341
+Husein Augar,Canada,Peanut Butter Cubes,02-Apr-24,$26,26
+Van Tuxwell,USA,Almond Choco,03-Apr-24,$312,272
+Husein Augar,New Zealand,White Choc,04-Apr-24,$61,61
+Jan Morforth,New Zealand,Milk Bars,05-Apr-24,$134,129
+Jan Morforth,New Zealand,Eclairs,06-Apr-24,$386,335
+Jan Morforth,India,99% Dark & Pure,07-Apr-24,$121,115
+Oby Sorrel,New Zealand,Mint Chip Choco,08-Apr-24,$317,322
+Oby Sorrel,USA,85% Dark Bars,09-Apr-24,$230,195
+Ches Bonnell,Canada,Orange Choco,10-Apr-24,$108,108
+Jehu Rudeforth,New Zealand,Milk Bars,11-Apr-24,$175,147
+Husein Augar,UK,99% Dark & Pure,12-Apr-24,$257,221
+Gigi Bohling,Australia,Eclairs,13-Apr-24,$319,310
+Jehu Rudeforth,UK,White Choc,14-Apr-24,$284,250
+Dennison Crosswaite,India,Orange Choco,15-Apr-24,$323,374
+Ches Bonnell,Australia,Almond Choco,16-Apr-24,$351,349
+Oby Sorrel,New Zealand,White Choc,17-Apr-24,$365,306
+Karlen McCaffrey,New Zealand,Eclairs,18-Apr-24,$269,249
+Jehu Rudeforth,Australia,Almond Choco,19-Apr-24,$140,130
+Gigi Bohling,India,85% Dark Bars,20-Apr-24,$196,176
+Dennison Crosswaite,USA,Almond Choco,21-Apr-24,$73,65
+Madelene Upcott,New Zealand,85% Dark Bars,22-Apr-24,$176,162
+Oby Sorrel,New Zealand,Peanut Butter Cubes,23-Apr-24,$379,372
+Jan Morforth,India,99% Dark & Pure,24-Apr-24,$167,181
+Oby Sorrel,India,Milk Bars,25-Apr-24,$61,63
+Husein Augar,Canada,Almond Choco,26-Apr-24,$258,267
+Ches Bonnell,India,Milk Bars,27-Apr-24,$394,385
+Karlen McCaffrey,India,White Choc,28-Apr-24,$436,349
+Madelene Upcott,UK,Smooth Sliky Salty,29-Apr-24,$123,124
+Jan Morforth,Australia,Mint Chip Choco,30-Apr-24,$198,192
+Gigi Bohling,Australia,85% Dark Bars,01-May-24,$221,221
+Madelene Upcott,USA,Peanut Butter Cubes,02-May-24,$123,114
+Gigi Bohling,India,Mint Chip Choco,03-May-24,$150,122
+Jan Morforth,Canada,Orange Choco,04-May-24,$131,109
+Gigi Bohling,Canada,Milk Bars,05-May-24,$397,397
+Oby Sorrel,Australia,Almond Choco,06-May-24,$290,303
+Gigi Bohling,India,Eclairs,07-May-24,$408,339
+Oby Sorrel,USA,99% Dark & Pure,08-May-24,$346,330
+Husein Augar,Canada,Almond Choco,09-May-24,$432,384
+Karlen McCaffrey,Australia,99% Dark & Pure,10-May-24,$53,60
+Husein Augar,India,Eclairs,11-May-24,$425,355
+Jehu Rudeforth,USA,Smooth Sliky Salty,12-May-24,$44,45
+Ches Bonnell,Australia,Almond Choco,13-May-24,$210,200
+Gigi Bohling,Australia,Peanut Butter Cubes,14-May-24,$228,245
+Husein Augar,Australia,Eclairs,15-May-24,$158,155
+Madelene Upcott,India,Mint Chip Choco,16-May-24,$89,75
+Jan Morforth,Canada,Milk Bars,17-May-24,$110,93
+Dennison Crosswaite,Australia,White Choc,18-May-24,$346,333
+Oby Sorrel,Australia,Mint Chip Choco,19-May-24,$163,141
+Ches Bonnell,USA,Peanut Butter Cubes,20-May-24,$142,137
+Ches Bonnell,Australia,Orange Choco,21-May-24,$370,370
+Jehu Rudeforth,UK,Orange Choco,22-May-24,$79,74
+Ches Bonnell,New Zealand,99% Dark & Pure,23-May-24,$342,367
+Jan Morforth,UK,Peanut Butter Cubes,24-May-24,$360,369
+Karlen McCaffrey,USA,Almond Choco,25-May-24,$280,247
+Karlen McCaffrey,India,Eclairs,26-May-24,$95,82
+Madelene Upcott,India,99% Dark & Pure,27-May-24,$69,79
+Jehu Rudeforth,UK,Peanut Butter Cubes,28-May-24,$146,128
+Karlen McCaffrey,New Zealand,Mint Chip Choco,29-May-24,$281,239
+Jan Morforth,Australia,Mint Chip Choco,30-May-24,$80,78
+Ches Bonnell,Australia,Smooth Sliky Salty,31-May-24,$169,193
+Husein Augar,Canada,Almond Choco,01-Jun-24,$71,63
+Karlen McCaffrey,UK,Mint Chip Choco,02-Jun-24,$213,225
+Jehu Rudeforth,USA,Smooth Sliky Salty,03-Jun-24,$31,28
+Jan Morforth,Australia,85% Dark Bars,04-Jun-24,$289,289
+Madelene Upcott,USA,Almond Choco,05-Jun-24,$45,41
+Dennison Crosswaite,UK,White Choc,06-Jun-24,$90,94
+Gigi Bohling,New Zealand,Milk Bars,07-Jun-24,$89,86
+Dennison Crosswaite,India,Milk Bars,08-Jun-24,$355,335
+Karlen McCaffrey,Canada,White Choc,09-Jun-24,$44,40
+Gigi Bohling,Canada,Milk Bars,10-Jun-24,$170,183
+Madelene Upcott,Australia,Mint Chip Choco,11-Jun-24,$301,244
+Madelene Upcott,UK,99% Dark & Pure,12-Jun-24,$209,216
+Karlen McCaffrey,India,Milk Bars,13-Jun-24,$270,278
+Gigi Bohling,Canada,Milk Bars,14-Jun-24,$310,325
+Gigi Bohling,New Zealand,Smooth Sliky Salty,15-Jun-24,$148,169
+Dennison Crosswaite,New Zealand,99% Dark & Pure,16-Jun-24,$340,334
+Dennison Crosswaite,India,Smooth Sliky Salty,17-Jun-24,$162,140
+Ches Bonnell,USA,Mint Chip Choco,18-Jun-24,$447,394
+Madelene Upcott,UK,Almond Choco,19-Jun-24,$196,211
+Madelene Upcott,Canada,Peanut Butter Cubes,20-Jun-24,$271,299
+Gigi Bohling,Australia,85% Dark Bars,21-Jun-24,$344,352
+Madelene Upcott,Canada,White Choc,22-Jun-24,$371,321
+Gigi Bohling,Canada,Peanut Butter Cubes,23-Jun-24,$359,343
+Ches Bonnell,New Zealand,99% Dark & Pure,24-Jun-24,$272,223
+Jehu Rudeforth,Australia,Eclairs,25-Jun-24,$40,36
+Jan Morforth,Australia,Mint Chip Choco,26-Jun-24,$227,207
+Husein Augar,USA,Almond Choco,27-Jun-24,$102,88
+Ches Bonnell,UK,Orange Choco,28-Jun-24,$411,357
+Madelene Upcott,UK,Peanut Butter Cubes,29-Jun-24,$108,109
+Van Tuxwell,USA,White Choc,30-Jun-24,$101,106
+Oby Sorrel,Canada,Orange Choco,01-Jul-24,$117,114
+Jan Morforth,USA,Mint Chip Choco,02-Jul-24,$276,264
+Madelene Upcott,Canada,Milk Bars,03-Jul-24,$215,237
+Husein Augar,India,Eclairs,04-Jul-24,$390,380
+Dennison Crosswaite,Australia,White Choc,05-Jul-24,$197,178
+Van Tuxwell,USA,99% Dark & Pure,06-Jul-24,$115,127
+Ches Bonnell,Australia,White Choc,07-Jul-24,$34,38
+Van Tuxwell,UK,White Choc,08-Jul-24,$20,22
+Ches Bonnell,UK,Peanut Butter Cubes,09-Jul-24,$155,161
+Jehu Rudeforth,New Zealand,Peanut Butter Cubes,10-Jul-24,$458,371
+Oby Sorrel,USA,Eclairs,11-Jul-24,$188,219
+Jan Morforth,India,99% Dark & Pure,12-Jul-24,$332,359
+Gigi Bohling,India,Orange Choco,13-Jul-24,$53,58
+Jehu Rudeforth,UK,Smooth Sliky Salty,14-Jul-24,$57,55
+Karlen McCaffrey,New Zealand,Milk Bars,15-Jul-24,$288,336
+Karlen McCaffrey,UK,99% Dark & Pure,16-Jul-24,$62,60
+Karlen McCaffrey,Canada,Almond Choco,17-Jul-24,$36,39
+Jehu Rudeforth,India,Peanut Butter Cubes,18-Jul-24,$166,173
+Jan Morforth,Australia,Milk Bars,19-Jul-24,$433,371
+Husein Augar,India,Orange Choco,20-Jul-24,$260,281
+Dennison Crosswaite,Canada,Eclairs,21-Jul-24,$63,57
+Van Tuxwell,UK,Smooth Sliky Salty,22-Jul-24,$342,338
+Van Tuxwell,Australia,85% Dark Bars,23-Jul-24,$346,340
+Gigi Bohling,India,Peanut Butter Cubes,24-Jul-24,$381,324
+Husein Augar,India,Orange Choco,25-Jul-24,$332,363
+Van Tuxwell,India,99% Dark & Pure,26-Jul-24,$135,111
+Husein Augar,New Zealand,99% Dark & Pure,27-Jul-24,$473,392
+Oby Sorrel,Australia,85% Dark Bars,28-Jul-24,$158,141
+Husein Augar,Australia,White Choc,29-Jul-24,$282,324
+Karlen McCaffrey,Australia,Mint Chip Choco,30-Jul-24,$268,240
+Jan Morforth,New Zealand,White Choc,31-Jul-24,$344,316
+Karlen McCaffrey,Australia,Smooth Sliky Salty,01-Aug-24,$299,258
+Van Tuxwell,Australia,Eclairs,02-Aug-24,$247,264
+Gigi Bohling,India,Milk Bars,03-Aug-24,$313,254
+Gigi Bohling,India,Eclairs,04-Aug-24,$381,316
+Van Tuxwell,UK,99% Dark & Pure,05-Aug-24,$269,300
+Jehu Rudeforth,USA,Orange Choco,06-Aug-24,$69,71
+Van Tuxwell,UK,Almond Choco,07-Aug-24,$287,333
+Van Tuxwell,India,White Choc,08-Aug-24,$264,223
+Jan Morforth,India,Peanut Butter Cubes,09-Aug-24,$173,142
+Jehu Rudeforth,India,Milk Bars,10-Aug-24,$268,215
+Jehu Rudeforth,Canada,Eclairs,11-Aug-24,$424,387
+Husein Augar,USA,Orange Choco,12-Aug-24,$385,345
+Jehu Rudeforth,New Zealand,85% Dark Bars,13-Aug-24,$377,336
+Jehu Rudeforth,Australia,85% Dark Bars,14-Aug-24,$210,195
+Jehu Rudeforth,New Zealand,Orange Choco,15-Aug-24,$390,317
+Van Tuxwell,UK,85% Dark Bars,16-Aug-24,$181,166
+Dennison Crosswaite,USA,Almond Choco,17-Aug-24,$276,280
+Karlen McCaffrey,Canada,99% Dark & Pure,18-Aug-24,$278,263
+Madelene Upcott,USA,Milk Bars,19-Aug-24,$98,114
+Dennison Crosswaite,New Zealand,Milk Bars,20-Aug-24,$138,121
+Jehu Rudeforth,India,Orange Choco,21-Aug-24,$48,43
+Madelene Upcott,UK,Mint Chip Choco,22-Aug-24,$74,73
+Jehu Rudeforth,Canada,Smooth Sliky Salty,23-Aug-24,$219,184
+Oby Sorrel,UK,Eclairs,24-Aug-24,$232,201
+Ches Bonnell,Canada,Almond Choco,25-Aug-24,$81,82
+Karlen McCaffrey,Canada,Peanut Butter Cubes,26-Aug-24,$157,178
+Jan Morforth,New Zealand,Eclairs,27-Aug-24,$225,249
+Oby Sorrel,Australia,Smooth Sliky Salty,28-Aug-24,$100,108
+Ches Bonnell,New Zealand,85% Dark Bars,29-Aug-24,$144,148
+Dennison Crosswaite,India,85% Dark Bars,30-Aug-24,$164,159
+Husein Augar,Australia,Smooth Sliky Salty,31-Aug-24,$258,211
+Madelene Upcott,UK,Mint Chip Choco,01-Sep-24,$153,159
+Ches Bonnell,Canada,Mint Chip Choco,02-Sep-24,$363,300
+Ches Bonnell,Canada,Smooth Sliky Salty,03-Sep-24,$162,144
+Madelene Upcott,Canada,Peanut Butter Cubes,04-Sep-24,$219,184
+Jan Morforth,Canada,Orange Choco,05-Sep-24,$166,164
+Van Tuxwell,India,Mint Chip Choco,06-Sep-24,$76,89
+Ches Bonnell,UK,Smooth Sliky Salty,07-Sep-24,$326,280
+Jehu Rudeforth,New Zealand,Eclairs,08-Sep-24,$103,109
+Van Tuxwell,Australia,Almond Choco,09-Sep-24,$120,132
+Ches Bonnell,UK,White Choc,10-Sep-24,$376,321
+Madelene Upcott,New Zealand,99% Dark & Pure,11-Sep-24,$427,380
+Madelene Upcott,New Zealand,Smooth Sliky Salty,12-Sep-24,$256,274
+Gigi Bohling,Australia,Eclairs,13-Sep-24,$352,368
+Ches Bonnell,Canada,Eclairs,14-Sep-24,$422,344
+Van Tuxwell,UK,99% Dark & Pure,15-Sep-24,$193,202
+Madelene Upcott,UK,Almond Choco,16-Sep-24,$353,312
+Gigi Bohling,India,Almond Choco,17-Sep-24,$130,144
+Madelene Upcott,USA,Milk Bars,18-Sep-24,$228,194
+Karlen McCaffrey,UK,Orange Choco,19-Sep-24,$200,223
+Oby Sorrel,UK,Orange Choco,20-Sep-24,$406,384
+Jan Morforth,Canada,Almond Choco,21-Sep-24,$296,342
+Husein Augar,Canada,Peanut Butter Cubes,22-Sep-24,$219,205
+Oby Sorrel,Canada,Smooth Sliky Salty,23-Sep-24,$317,267
+Oby Sorrel,Canada,99% Dark & Pure,24-Sep-24,$85,96
+Karlen McCaffrey,Canada,Smooth Sliky Salty,25-Sep-24,$312,325
+Karlen McCaffrey,USA,Peanut Butter Cubes,26-Sep-24,$266,230
+Jehu Rudeforth,USA,Orange Choco,27-Sep-24,$243,222
+Karlen McCaffrey,New Zealand,Smooth Sliky Salty,28-Sep-24,$303,311
+Madelene Upcott,Australia,99% Dark & Pure,29-Sep-24,$286,260
+Gigi Bohling,UK,Almond Choco,30-Sep-24,$48,47
+Jan Morforth,Canada,Smooth Sliky Salty,01-Oct-24,$154,129
+Madelene Upcott,India,Orange Choco,02-Oct-24,$84,87
+Gigi Bohling,New Zealand,Almond Choco,03-Oct-24,$345,299
+Ches Bonnell,Australia,Milk Bars,04-Oct-24,$36,33
+Oby Sorrel,New Zealand,Peanut Butter Cubes,05-Oct-24,$110,96
+Oby Sorrel,UK,Orange Choco,06-Oct-24,$247,247
+Husein Augar,USA,White Choc,07-Oct-24,$324,284
+Van Tuxwell,Australia,White Choc,08-Oct-24,$238,211
+Gigi Bohling,Australia,Mint Chip Choco,09-Oct-24,$349,347
+Husein Augar,India,Peanut Butter Cubes,10-Oct-24,$318,369
+Dennison Crosswaite,New Zealand,99% Dark & Pure,11-Oct-24,$86,70
+Gigi Bohling,Australia,Peanut Butter Cubes,12-Oct-24,$433,381
+Gigi Bohling,New Zealand,Peanut Butter Cubes,13-Oct-24,$236,253
+Jan Morforth,Australia,Smooth Sliky Salty,14-Oct-24,$298,261
+Dennison Crosswaite,UK,85% Dark Bars,15-Oct-24,$54,56
+Gigi Bohling,New Zealand,85% Dark Bars,16-Oct-24,$266,256
+Oby Sorrel,India,Smooth Sliky Salty,17-Oct-24,$352,295
+Ches Bonnell,India,99% Dark & Pure,18-Oct-24,$247,240
+Oby Sorrel,New Zealand,Mint Chip Choco,19-Oct-24,$50,52
+Van Tuxwell,New Zealand,Peanut Butter Cubes,20-Oct-24,$212,218
+Oby Sorrel,New Zealand,Mint Chip Choco,21-Oct-24,$330,375
+Husein Augar,Australia,Orange Choco,22-Oct-24,$276,294
+Van Tuxwell,Canada,Peanut Butter Cubes,23-Oct-24,$69,72
+Jan Morforth,India,Milk Bars,24-Oct-24,$353,384
+Oby Sorrel,Canada,Orange Choco,25-Oct-24,$336,384
+Oby Sorrel,USA,Milk Bars,26-Oct-24,$87,84
+Oby Sorrel,UK,White Choc,27-Oct-24,$303,324
+Dennison Crosswaite,Australia,Eclairs,28-Oct-24,$199,174
+Oby Sorrel,Australia,99% Dark & Pure,29-Oct-24,$299,245
+Oby Sorrel,India,Eclairs,30-Oct-24,$181,189
+Jehu Rudeforth,Australia,Almond Choco,31-Oct-24,$342,317
+Madelene Upcott,USA,Almond Choco,01-Nov-24,$419,398
+Ches Bonnell,UK,Orange Choco,02-Nov-24,$283,322
+Jehu Rudeforth,UK,White Choc,03-Nov-24,$336,373
+Ches Bonnell,Canada,Peanut Butter Cubes,04-Nov-24,$456,379
+Ches Bonnell,Australia,99% Dark & Pure,05-Nov-24,$56,54
+Jehu Rudeforth,USA,White Choc,06-Nov-24,$136,116
+Husein Augar,USA,Almond Choco,07-Nov-24,$258,294
+Gigi Bohling,USA,Peanut Butter Cubes,08-Nov-24,$265,244
+Jan Morforth,Australia,Milk Bars,09-Nov-24,$47,39
+Ches Bonnell,Australia,Eclairs,10-Nov-24,$67,56
+Karlen McCaffrey,Canada,85% Dark Bars,11-Nov-24,$185,217
+Madelene Upcott,New Zealand,85% Dark Bars,12-Nov-24,$269,254
+Madelene Upcott,India,Orange Choco,13-Nov-24,$83,83
+Gigi Bohling,Canada,Smooth Sliky Salty,14-Nov-24,$98,85
+Karlen McCaffrey,New Zealand,85% Dark Bars,15-Nov-24,$61,69
+Karlen McCaffrey,UK,Eclairs,16-Nov-24,$224,234
+Ches Bonnell,Canada,White Choc,17-Nov-24,$26,22
+Dennison Crosswaite,Australia,Smooth Sliky Salty,18-Nov-24,$246,237
+Jehu Rudeforth,New Zealand,Almond Choco,19-Nov-24,$206,200
+Madelene Upcott,USA,Milk Bars,20-Nov-24,$244,197
+Husein Augar,New Zealand,Orange Choco,21-Nov-24,$272,278
+Ches Bonnell,UK,Almond Choco,22-Nov-24,$189,218
+Dennison Crosswaite,UK,Eclairs,23-Nov-24,$298,296
+Ches Bonnell,New Zealand,85% Dark Bars,24-Nov-24,$283,310
+Jehu Rudeforth,USA,Mint Chip Choco,25-Nov-24,$326,369
+Oby Sorrel,USA,Almond Choco,26-Nov-24,$348,323
+Madelene Upcott,India,Almond Choco,27-Nov-24,$266,216
+Husein Augar,India,Milk Bars,28-Nov-24,$224,207
+Husein Augar,Canada,85% Dark Bars,29-Nov-24,$121,109
+Ches Bonnell,India,Peanut Butter Cubes,30-Nov-24,$242,247
+Husein Augar,USA,Mint Chip Choco,01-Dec-24,$78,72
+Dennison Crosswaite,India,Mint Chip Choco,02-Dec-24,$429,373
+Oby Sorrel,India,Peanut Butter Cubes,03-Dec-24,$370,341
+Oby Sorrel,UK,Orange Choco,04-Dec-24,$76,65
+Husein Augar,New Zealand,Mint Chip Choco,05-Dec-24,$340,318
+Madelene Upcott,New Zealand,Almond Choco,06-Dec-24,$59,64
+Van Tuxwell,UK,Eclairs,07-Dec-24,$318,294
+Jehu Rudeforth,Australia,Peanut Butter Cubes,08-Dec-24,$55,53
+Ches Bonnell,USA,Orange Choco,09-Dec-24,$188,205
+Dennison Crosswaite,Australia,Milk Bars,10-Dec-24,$295,269
+Oby Sorrel,Canada,Smooth Sliky Salty,11-Dec-24,$348,296
+Ches Bonnell,India,Mint Chip Choco,12-Dec-24,$162,179
+Dennison Crosswaite,UK,Mint Chip Choco,13-Dec-24,$395,370
+Husein Augar,Australia,99% Dark & Pure,14-Dec-24,$359,314
+Jan Morforth,USA,85% Dark Bars,15-Dec-24,$100,99
+Ches Bonnell,India,White Choc,16-Dec-24,$263,275
+Dennison Crosswaite,Canada,Smooth Sliky Salty,17-Dec-24,$297,297
+Ches Bonnell,UK,Milk Bars,18-Dec-24,$156,146
+Husein Augar,UK,Mint Chip Choco,19-Dec-24,$337,300
+Husein Augar,USA,99% Dark & Pure,20-Dec-24,$388,361
+Dennison Crosswaite,USA,White Choc,21-Dec-24,$295,330
+Ches Bonnell,India,Eclairs,22-Dec-24,$364,309
+Dennison Crosswaite,India,Peanut Butter Cubes,23-Dec-24,$318,261
+Van Tuxwell,UK,Almond Choco,24-Dec-24,$109,122
+Ches Bonnell,USA,Smooth Sliky Salty,25-Dec-24,$306,322
+Gigi Bohling,Australia,Eclairs,26-Dec-24,$145,158
+Van Tuxwell,UK,Smooth Sliky Salty,27-Dec-24,$264,222
+Jehu Rudeforth,Australia,Peanut Butter Cubes,28-Dec-24,$169,139
+Dennison Crosswaite,New Zealand,Eclairs,29-Dec-24,$120,138
+Jehu Rudeforth,India,85% Dark Bars,30-Dec-24,$78,79
+Oby Sorrel,New Zealand,Mint Chip Choco,31-Dec-24,$357,385
