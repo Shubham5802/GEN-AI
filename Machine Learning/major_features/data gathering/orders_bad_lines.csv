@@ -1,0 +1,7 @@
+order_id,customer,product,amount
+101,Asha,Laptop,55000
+102,Ravi,Mouse,500
+103,Neha,Keyboard,1500,EXTRA,VALUES
+104,Aman,Monitor,12000
+105,Sara,Webcam,2500,EXTRA
+106,Kabir,Headset,3000

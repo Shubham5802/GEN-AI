@@ -1,0 +1,61 @@
+date	time	latitude	longitude	depth_km	magnitude	location	felt
+2023-01-01	03:07:47	-6.58	101.21	82	3.2	Banda Sea, Maluku	No
+2023-01-07	11:35:36	3.02	112.57	302	3.9	Sumatra, Indonesia	Yes
+2023-01-13	17:01:29	1.37	117.4	74	4.6	Sumatra, Indonesia	No
+2023-01-19	03:24:55	-1.77	107.86	84	6.1	Papua, Indonesia	Yes
+2023-01-25	13:04:32	0.08	122.26	511	5.6	Halmahera, North Maluku	No
+2023-01-31	03:45:56	0.58	122.11	309	3.1	Sulawesi, Indonesia	No
+2023-02-07	23:37:52	2.0	105.79	176	3.2	Sumatra, Indonesia	No
+2023-02-13	08:08:30	4.34	123.02	517	4.9	Sumatra, Indonesia	No
+2023-02-19	10:39:59	-8.1	111.08	204	6.7	Papua, Indonesia	No
+2023-02-25	06:51:08	-0.48	128.06	106	6.8	Nias, North Sumatra	No
+2023-03-03	08:47:14	-8.2	108.07	540	4.5	Sulawesi, Indonesia	No
+2023-03-09	16:27:30	-3.41	130.95	11	6.7	Papua, Indonesia	Yes
+2023-03-16	22:49:50	2.08	113.68	565	6.9	Banda Sea, Maluku	No
+2023-03-22	13:58:58	3.82	119.9	45	4.7	Nias, North Sumatra	No
+2023-03-28	03:12:18	1.65	125.3	484	6.1	Sumatra, Indonesia	No
+2023-04-03	13:49:29	-9.93	118.33	278	4.5	Bali Region, Indonesia	No
+2023-04-09	23:21:55	-4.75	106.59	79	3.6	Papua, Indonesia	No
+2023-04-15	14:43:14	-7.89	139.07	584	5.4	Lombok, West Nusa Tenggara	Yes
+2023-04-22	14:48:53	5.48	99.32	259	3.4	Nias, North Sumatra	Yes
+2023-04-28	20:58:07	-8.2	109.62	31	5.8	Java Sea, Indonesia	Yes
+2023-05-04	18:28:41	-6.59	119.71	433	6.4	Lombok, West Nusa Tenggara	No
+2023-05-10	06:00:04	-4.78	96.29	594	6.8	Sumatra, Indonesia	No
+2023-05-16	23:53:18	-9.53	101.97	97	4.9	Sunda Strait, Indonesia	No
+2023-05-22	10:14:08	3.43	130.97	323	3.5	Banda Sea, Maluku	No
+2023-05-29	20:40:04	-0.32	130.27	558	6.8	Papua, Indonesia	No
+2023-06-04	04:33:54	-7.94	123.66	76	6.7	Banda Sea, Maluku	Yes
+2023-06-10	23:13:36	-2.53	135.58	474	7.1	Bali Region, Indonesia	No
+2023-06-16	00:10:12	-9.24	129.0	254	5.5	Halmahera, North Maluku	Yes
+2023-06-22	10:20:43	-0.72	108.45	37	5.8	Sumatra, Indonesia	Yes
+2023-06-28	11:20:54	-6.79	124.02	128	4.6	Nias, North Sumatra	No
+2023-07-05	15:41:44	-9.88	110.3	515	3.8	Papua, Indonesia	No
+2023-07-11	08:53:01	-8.66	128.74	429	4.2	Papua, Indonesia	No
+2023-07-17	07:09:00	-1.62	112.32	532	6.0	Sulawesi, Indonesia	Yes
+2023-07-23	23:05:27	-0.31	101.9	327	4.4	Sumatra, Indonesia	No
+2023-07-29	19:41:51	-5.3	134.44	83	5.9	Sunda Strait, Indonesia	Yes
+2023-08-04	01:29:02	-0.2	126.07	176	5.1	Sumatra, Indonesia	Yes
+2023-08-11	04:50:04	-4.87	128.51	183	4.9	Halmahera, North Maluku	Yes
+2023-08-17	14:01:18	-8.41	120.18	156	7.1	Banda Sea, Maluku	Yes
+2023-08-23	22:19:18	-5.46	130.23	53	3.7	Sumatra, Indonesia	No
+2023-08-29	02:46:10	-4.18	115.15	520	5.0	Sulawesi, Indonesia	Yes
+2023-09-04	11:01:01	4.1	120.46	60	3.7	Java Sea, Indonesia	No
+2023-09-10	20:00:27	-8.65	97.82	460	6.9	Sumatra, Indonesia	Yes
+2023-09-17	10:07:38	-9.12	119.98	430	5.1	Banda Sea, Maluku	Yes
+2023-09-23	17:59:11	-1.52	131.66	264	4.4	Java Sea, Indonesia	No
+2023-09-29	22:03:08	4.91	126.75	377	3.7	Bali Region, Indonesia	Yes
+2023-10-05	14:52:53	4.02	131.14	246	5.5	Bali Region, Indonesia	No
+2023-10-11	17:01:25	0.7	117.32	318	4.7	Sumatra, Indonesia	Yes
+2023-10-17	19:31:11	-9.43	134.66	443	3.5	Bali Region, Indonesia	No
+2023-10-24	16:05:41	2.4	99.87	278	3.1	Lombok, West Nusa Tenggara	Yes
+2023-10-30	00:21:17	0.43	134.41	582	4.6	Banda Sea, Maluku	Yes
+2023-11-05	22:43:39	-8.2	111.71	504	5.4	Banda Sea, Maluku	No
+2023-11-11	11:17:51	-3.06	99.09	52	5.2	Halmahera, North Maluku	Yes
+2023-11-17	22:13:14	-9.71	122.87	542	6.8	Sulawesi, Indonesia	Yes
+2023-11-23	07:28:15	2.33	115.47	99	6.8	Bali Region, Indonesia	No
+2023-11-30	09:58:22	1.0	114.28	130	6.9	Lombok, West Nusa Tenggara	No
+2023-12-06	22:30:20	2.37	133.34	220	6.4	Java Sea, Indonesia	Yes
+2023-12-12	22:26:46	1.67	101.2	490	5.0	Bali Region, Indonesia	No
+2023-12-18	07:59:44	-6.22	122.76	307	5.2	Banda Sea, Maluku	No
+2023-12-24	21:02:06	2.14	113.62	455	4.7	Papua, Indonesia	No
+2023-12-31	01:31:24	-6.51	118.77	47	4.7	Sumatra, Indonesia	No
